@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - `made-to-stick` skill: audits copy against the six principles from Chip and Dan Heath's *Made to Stick* (Simple, Unexpected, Concrete, Credible, Emotional, Stories)
-- Funder Stories checks for announcement, results/renewal and pilot → scale posts, with the retelling test ranked first
+- Funder Stories checks for announcement, results/renewal and pilot → scale posts, with a header line naming the post type and the retelling test result
 - Audits present ranked findings and questions only; copy is rewritten only on request, and specifics are never invented
 - Fictional sample drafts and expected findings in `tests/made-to-stick/`
 

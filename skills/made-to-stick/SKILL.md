@@ -175,9 +175,9 @@ did x things with the dollars" doesn't.
 
 ### Identify the post type
 
-Name the type in the audit's header line (see **Audit Output**). A post can be more than one type,
-such as a renewal announcement that also reports on the first round. Apply
-the checks for every type that fits.
+Name the type in the audit's header line (see **Audit Output**). A post
+can be more than one type, such as a renewal announcement that also
+reports on the first round. Apply the checks for every type that fits.
 
 | Type | Situation | What the post must give the champion |
 |------|-----------|--------------------------------------|
