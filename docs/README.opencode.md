@@ -21,6 +21,8 @@ Talk About Us applies [Anil Dash's shareability framework](https://www.anildash.
 3. **The Emotional Resonance Test** - Is this emotionally gripping or comprehensively technical?
 4. **The Values-First Test** - Are values embedded in how people naturally discuss this?
 
+The repository also includes a second skill, **made-to-stick**. It audits blog posts and announcements against the six principles from Chip and Dan Heath's *Made to Stick* (Simple, Unexpected, Concrete, Credible, Emotional, Stories). It includes extra checks for funding, partnership, renewal and pilot posts. It presents findings and questions and doesn't rewrite your copy unless you ask.
+
 ## Usage Examples
 
 **Audit local content:**
@@ -38,11 +40,17 @@ Talk About Us applies [Anil Dash's shareability framework](https://www.anildash.
 @talk-about-us Apply the shareability audit to this paragraph: "We leverage innovative solutions..."
 ```
 
+**Funding or partnership post:**
+```
+@made-to-stick Audit this renewal announcement
+```
+
 ## Skill Location
 
 After installation, OpenCode discovers the skill at:
 ```
 ~/.config/opencode/skills/talk-about-us/SKILL.md
+~/.config/opencode/skills/made-to-stick/SKILL.md
 ```
 OpenCode also supports project skills under `.opencode/skills/<skill-name>/SKILL.md`. See the [OpenCode skills guide](https://opencode.ai/docs/skills).
 

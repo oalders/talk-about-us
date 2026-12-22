@@ -57,6 +57,18 @@ The framework applies four tests from [Anil Dash's shareability article](https:/
 3. **The Emotional Resonance Test** - Is this emotionally gripping or comprehensively technical?
 4. **The Values-First Test** - Are values embedded in how people naturally discuss this?
 
+## Made to Stick Audit
+
+The repository also includes a second skill, **made-to-stick**. It audits blog posts and announcements against the six principles from Chip and Dan Heath's *Made to Stick* (Simple, Unexpected, Concrete, Credible, Emotional, Stories). It includes extra checks for funding, partnership, renewal and pilot posts. It presents findings and questions and doesn't rewrite your copy unless you ask.
+
+To use it, paste [skills/made-to-stick/SKILL.md](../skills/made-to-stick/SKILL.md) into a conversation in the same way, then ask:
+
+```
+Audit this renewal announcement:
+
+[Your post here]
+```
+
 ## Getting Help
 
 - Report issues: https://github.com/oalders/talk-about-us/issues

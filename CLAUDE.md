@@ -29,8 +29,12 @@ This is a documentation-only skill with no build system, dependencies, or execut
 
 ```
 skills/
-└── talk-about-us/
-    └── SKILL.md              # The skill definition and audit framework
+├── talk-about-us/
+│   └── SKILL.md              # Anil Dash shareability audit
+└── made-to-stick/
+    └── SKILL.md              # Made to Stick (SUCCESs) audit, incl. funder stories
+tests/
+└── made-to-stick/            # Fictional sample drafts + expected findings (hand-checked)
 .claude-plugin/               # Claude Code plugin metadata
 .codex/
 └── INSTALL.md                # Codex installation instructions
@@ -42,10 +46,13 @@ docs/
 └── README.opencode.md        # OpenCode usage guide
 ```
 
-**How it works:** The AI assistant loads SKILL.md when users work with content that matches the skill's description. The skill guides the assistant through four tests (Absence, Distinctiveness, Emotional Resonance, Values-First) to audit content shareability.
+**How it works:** The AI assistant loads SKILL.md when users work with content that matches the skill's description. `talk-about-us` guides the assistant through four tests (Absence, Distinctiveness, Emotional Resonance, Values-First) to audit content shareability. `made-to-stick` applies six tests (Simple, Unexpected, Concrete, Credible, Emotional, Stories), plus funder-story checks for funding and partnership posts. It presents findings and questions only. It never rewrites copy unless the user asks, and never invents specifics.
+
+To check `made-to-stick` after editing it, run the scenarios in `tests/made-to-stick/README.md`.
 
 ## Key Files
 
-- `skills/talk-about-us/SKILL.md` - The complete audit framework with tests, examples, and verification steps
+- `skills/talk-about-us/SKILL.md` - The shareability audit framework with tests, examples, and verification steps
+- `skills/made-to-stick/SKILL.md` - The Made to Stick audit, including the Funder Stories section
 - `.claude-plugin/plugin.json` - Plugin version and metadata
 - `README.md` - User documentation with installation, usage, and a complete real-world audit example

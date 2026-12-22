@@ -1,7 +1,7 @@
 {
   "name": "talk-about-us",
-  "version": "1.0.0",
-  "description": "Audit content for shareability using Anil Dash's framework - ensure others can authentically talk about your work without you present",
+  "version": "1.1.0",
+  "description": "Copy audits: Anil Dash's shareability framework (talk-about-us) and the Heaths' Made to Stick principles (made-to-stick), including funder and partnership posts",
   "author": {
     "name": "Olaf Alders",
     "url": "https://github.com/oalders"
@@ -9,6 +9,6 @@
   "homepage": "https://github.com/oalders/talk-about-us",
   "repository": "https://github.com/oalders/talk-about-us",
   "license": "MIT",
-  "keywords": ["content", "marketing", "seo", "copywriting", "shareability", "messaging", "anil-dash"],
+  "keywords": ["content", "marketing", "seo", "copywriting", "shareability", "messaging", "anil-dash", "made-to-stick", "storytelling", "fundraising"],
   "skills": "./skills/"
 }
