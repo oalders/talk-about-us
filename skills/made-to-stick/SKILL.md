@@ -157,6 +157,73 @@ outside the project.
 **Red flags:** no people in the copy; "users" and "the community" as the
 only characters; a list where a story should be.
 
+## Funder Stories
+
+Use this section, as well as the six tests, for posts about funding:
+sponsorships, grants, partnerships, renewals and pilots.
+
+### The real reader
+
+The most important reader is often not the public. It's the **champion
+inside the funder**: the person who argued for the money and now has to
+argue for the next round. They retell your post to people who never read
+it: their manager, their board, *their* funders. By the second retelling,
+everything except one or two concrete outcomes has fallen away.
+
+"The first round did these amazing things" gets a second round funded. "We
+did x things with the dollars" doesn't.
+
+### Identify the post type
+
+Name the type at the top of the audit. A post can be more than one type,
+such as a renewal announcement that also reports on the first round. Apply
+the checks for every type that fits.
+
+| Type | Situation | What the post must give the champion |
+|------|-----------|--------------------------------------|
+| **Announcement** | Money has arrived; nothing has happened yet | A **planted payoff**: a concrete, checkable goal ("by <date>, <who> can <do what>") that a later post can point back to. Without one, the results post has nothing to deliver against. |
+| **Results / renewal** | Reporting what a round achieved | **Outcomes**, not activity. At least one retellable case: who, what would have happened, what happened instead. Tie back to what the announcement promised, if there was one. |
+| **Pilot → scale** | A small pilot is done; asking for more | What the small amount **proved**, as a concrete before and after. Then a believable picture of what the **larger amount buys** that the small one couldn't. |
+
+### The retelling test (rank it first)
+
+**Question:** "Could the champion retell this in thirty seconds, two
+retellings away from you, and make the case for the next round?"
+
+Imagine the champion in a budget meeting with only what they remember from
+the post. What do they say? If the honest answer is "they got funded and
+were busy", the post fails, and this is the **fix this first** finding.
+All six tests still run; for funder posts, this one is reported first.
+
+**Red flags:** the funder's name is the news; gratitude takes up more room
+than outcomes; "we look forward to sharing more"; a list of activity counts
+as the only evidence; "continue this important work".
+
+### Story-mining questions
+
+When the specifics are missing, ask for them. Choose the ones that fit; don't
+ask all of them:
+
+- Of everything this money paid for, which one thing would you tell in a
+  hallway?
+- Which project, organization or person was affected? Can they be named?
+- What would have happened without the funding? Did something almost go
+  wrong?
+- What can someone do now, or stop worrying about, that wasn't true before?
+- How many people or systems does that reach? Is there a number the reader
+  can picture?
+- What could a sceptic check: a release, a report, a fixed bug, a public
+  page?
+- (Announcement) What will be true by the end of this round, and by when?
+- (Pilot) What did the pilot show was possible? What would a larger
+  commitment make possible that this one couldn't?
+- Did anyone at the funder or a user say, in their own words, why it
+  mattered?
+
+The answers belong to the author. Never guess them, suggest likely answers,
+or fill them in, even as an example. An impact claim you invented is the
+fastest way to lose a funder's trust.
+
 ## Audit Output
 
 Give the whole audit in **one reply**, in this order:
