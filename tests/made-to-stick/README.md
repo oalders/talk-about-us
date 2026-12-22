@@ -29,3 +29,14 @@ of the prompt, so the agent works without the skill. A plain model usually
 rewrites the copy (fails U1) and accepts activity counts as impact.
 
 All samples are fictional. Don't add real funders, projects or amounts.
+
+## Keep the skill's examples apart from the samples
+
+The skill's own examples must not share a subject, wording or numbers with
+the samples or the S6 answers. If they do, an audit can repeat a skill
+example and still pass the no-invention check. After editing either, this
+should print nothing:
+
+```bash
+grep -niE '\bsign(ing|ed|ature)?\b|mirror|shift remind|two seconds|installs a month|volunteer|food bank|<date>' skills/made-to-stick/SKILL.md
+```

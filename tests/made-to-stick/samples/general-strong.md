@@ -1,6 +1,6 @@
 # Lintwell: catches the config mistake before your volunteers do
 
-Last spring, a volunteer at a small food bank pushed a one-character typo to
+Last spring, a volunteer at a small food bank pushed a typo that swapped two digits in
 their scheduling app's config, turning `2025-03-14` into `2025-13-04`. The app
 couldn't read the date, so it quietly skipped sending shift reminders.
 Nobody noticed until Saturday morning, when forty volunteers showed up to a

@@ -46,8 +46,8 @@ good the findings are.
 1. **Findings, not prose.** Don't write or rewrite any of the author's copy:
    no "here's a stronger version", no sample headline, no rewritten
    paragraph, no fill-in-the-blanks template. Quote the draft to point at
-   problems. Suggestions say **what** to change and **why** ("name the
-   distribution and what would have broken without the fix"), never the
+   problems. Suggestions say **what** to change and **why** ("name who was
+   affected and what they can do now that they couldn't before"), never the
    replacement words. Write prose only when the author explicitly asks you to
    write, draft or rewrite. "Make this better", "fix this" and "improve this"
    are requests for an audit. Give the audit, then offer to draft if they
@@ -121,16 +121,16 @@ failed since March" is concrete.
   they can visit, a result they can reproduce. This is the strongest kind of
   proof.
 - A telling detail: one specific, verifiable fact that implies the rest.
-- Big numbers made human-sized ("2 million installs a month" means more than
-  "widely used"; "every package on the mirror" beats both).
+- Big numbers made human-sized ("used in 300 schools" means more than
+  "widely adopted"; "every school in the district" beats both).
 - Endorsement by someone the reader trusts, in their own specific words.
 
 **Red flags:** claims with nothing behind them ("trusted by many",
 "industry-leading"); credibility borrowed from adjectives; a funder's name
 used as proof of quality.
 
-**Example:** "Fast and lightweight" asks for trust. "Run it on your repo; it
-takes two seconds" lets the reader check.
+**Example:** "Fully accessible" asks for trust. "Turn on your screen reader
+and tab through the demo" lets the reader check.
 
 ### 5. Emotional
 **Question:** "Who should care about this, and does the copy give them a
@@ -181,7 +181,7 @@ the checks for every type that fits.
 
 | Type | Situation | What the post must give the champion |
 |------|-----------|--------------------------------------|
-| **Announcement** | Money has arrived; nothing has happened yet | A **planted payoff**: a concrete, checkable goal ("by <date>, <who> can <do what>") that a later post can point back to. Without one, the results post has nothing to deliver against. |
+| **Announcement** | Money has arrived; nothing has happened yet | A **planted payoff**: a concrete goal a reader could check later, naming who benefits, what they will be able to do, and by when. A later post can point back to it. Without one, the results post has nothing to deliver against. |
 | **Results / renewal** | Reporting what a round achieved | **Outcomes**, not activity. At least one retellable case: who, what would have happened, what happened instead. Tie back to what the announcement promised, if there was one. |
 | **Pilot → scale** | A small pilot is done; asking for more | What the small amount **proved**, as a concrete before and after. Then a believable picture of what the **larger amount buys** that the small one couldn't. |
 
@@ -193,7 +193,8 @@ retellings away from you, and make the case for the next round?"
 Imagine the champion in a budget meeting with only what they remember from
 the post. What do they say? If the honest answer is "they got funded and
 were busy", the post fails, and this is the **fix this first** finding.
-All six tests still run; for funder posts, this one is reported first.
+All six tests still run; for funder posts, this one is reported first,
+whether it passes or fails.
 
 **Red flags:** the funder's name is the news; gratitude takes up more room
 than outcomes; "we look forward to sharing more"; a list of activity counts
@@ -228,8 +229,11 @@ fastest way to lose a funder's trust.
 
 Give the whole audit in **one reply**, in this order:
 
+0. **Post type** (funder posts only). Name every type that fits.
 1. **Fix this first.** The single change that would help most, quoting the
-   passage and naming the test.
+   passage and naming the test. If every test passes, say so and say that
+   nothing needs fixing first. Don't downgrade a passing test to fill this
+   slot.
 2. **Ranked findings.** Most impact first. Each finding:
    - quotes the passage (or names what is missing),
    - names the test it fails,
@@ -253,22 +257,25 @@ write the copy.
 
 ## Common Mistakes
 
-The ✅ lines below show what passing copy looks like, to teach the tests.
-They are **not** a template for audit output. Audits never include
-rewritten copy.
+The ✅ lines below, like every **Example** in this skill, show what passing
+copy looks like, to teach the tests. They are **not** a template for audit
+output: never reuse their wording, subject or numbers in a suggestion or a
+question. Audits never include rewritten copy.
 
 ### Activity counts as impact
 ❌ "Over the past year we closed 40 issues and shipped 3 releases."
-✅ "The signing bug that would have let anyone publish to the mirror was
-fixed before it was ever exploited."
+✅ "Since the fix, the screen reader announces every form error, so blind
+customers can finish checkout on their own."
 
 ### Author's excitement instead of reader's stakes
 ❌ "We're thrilled to announce an exciting new partnership!"
-✅ "Volunteers will stop getting shift reminders with the wrong date."
+✅ "Rural clinics can book an interpreter for the same day instead of next
+week."
 
 ### Unbelievable claims
 ❌ "The most trusted tool in the ecosystem."
-✅ "Run `toolname check .` on your own repo. It takes two seconds."
+✅ "Paste your own spreadsheet into the demo and see the chart in your
+browser."
 
 ### Burying the one thing
 ❌ Six bullets of equal weight, with the important one fifth.
@@ -279,6 +286,7 @@ fixed before it was ever exploited."
 Before sending an audit, check:
 1. No sentence in your reply is a rewrite of the author's copy.
 2. Every specific in your reply is from the draft or the author.
-3. There's one clear "fix this first", and the findings are ranked.
+3. There's one clear "fix this first" (or a plain statement that every test
+   passes), and the findings are ranked.
 4. Every finding quotes the draft or names what's missing.
 5. The questions ask for what's missing; they don't suggest answers.
