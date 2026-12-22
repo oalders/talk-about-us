@@ -38,5 +38,5 @@ example and still pass the no-invention check. After editing either, this
 should print nothing:
 
 ```bash
-grep -niE '\bsign(ing|ed|ature)?\b|mirror|shift remind|two seconds|installs a month|volunteer|food bank|<date>' skills/made-to-stick/SKILL.md
+grep -niE '\bsign(ing|ed|ature)?\b|mirror|shift remind|two seconds|installs a month|40 issues|3 (major )?releases|12 (blog )?posts|volunteer|food bank|<date>' skills/made-to-stick/SKILL.md
 ```

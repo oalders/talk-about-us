@@ -1,6 +1,6 @@
 ---
 name: made-to-stick
-description: Use when reviewing blog posts, announcements, landing pages or other copy for whether it will be remembered and retold, including funding, sponsorship, partnership, grant renewal and pilot announcements. Applies the six SUCCESs principles from Chip and Dan Heath's Made to Stick, and presents ranked findings and questions instead of rewriting the copy.
+description: Use when reviewing blog posts, announcements, landing pages or other copy for whether it will be remembered and retold, including funding, sponsorship, partnership, grant renewal and pilot announcements.
 ---
 
 # Made to Stick
@@ -100,8 +100,8 @@ faster by deleting a third of it" opens a question.
 
 - Specific people, places, things and numbers the reader can see in their
   head.
-- **Outcomes, not outputs.** "Closed 40 issues", "shipped 3 releases",
-  "published 12 posts" are *activity*. They describe effort, not what
+- **Outcomes, not outputs.** "Merged 18 pull requests", "cut 2 releases",
+  "gave 5 talks" are *activity*. They describe effort, not what
   changed. An outcome is what's different in the world: who can now do
   what, what no longer breaks, what risk is gone. Activity counts don't
   pass this test, however large they are.
@@ -193,8 +193,8 @@ retellings away from you, and make the case for the next round?"
 Imagine the champion in a budget meeting with only what they remember from
 the post. What do they say? If the honest answer is "they got funded and
 were busy", the post fails, and this is the **fix this first** finding.
-All six tests still run; for funder posts, this one is reported first,
-whether it passes or fails.
+If it passes, say so in the audit's header line and rank the other
+findings as usual. All six tests still run either way.
 
 **Red flags:** the funder's name is the news; gratitude takes up more room
 than outcomes; "we look forward to sharing more"; a list of activity counts
@@ -229,12 +229,14 @@ fastest way to lose a funder's trust.
 
 Give the whole audit in **one reply**, in this order:
 
-0. **Post type** (funder posts only). Name every type that fits.
-1. **Fix this first.** The single change that would help most, quoting the
-   passage and naming the test. If every test passes, say so and say that
+1. **Header** (funder posts only). One line: every post type that fits,
+   and the retelling test's result (pass or fail).
+2. **Fix this first.** The single change that would help most, quoting the
+   passage and naming the test. For a funder post whose retelling test
+   fails, that is this finding. If every test passes, say so and say that
    nothing needs fixing first. Don't downgrade a passing test to fill this
    slot.
-2. **Ranked findings.** Most impact first. Each finding:
+3. **Ranked findings.** Most impact first. Each finding:
    - quotes the passage (or names what is missing),
    - names the test it fails,
    - says why it matters for this copy's reader,
@@ -242,8 +244,8 @@ Give the whole audit in **one reply**, in this order:
 
    Only report real problems. Strong copy gets few findings. Don't invent
    weaknesses to fill all six tests.
-3. **Scorecard.** One line per test: pass / weak / fail.
-4. **Questions for you.** The specifics you need from the author to fix the
+4. **Scorecard.** One line per test: pass / weak / fail.
+5. **Questions for you.** The specifics you need from the author to fix the
    findings: names, outcomes, numbers, cases. Ask only what the draft
    doesn't answer.
 
@@ -263,7 +265,7 @@ output: never reuse their wording, subject or numbers in a suggestion or a
 question. Audits never include rewritten copy.
 
 ### Activity counts as impact
-❌ "Over the past year we closed 40 issues and shipped 3 releases."
+❌ "Over the past year we merged 18 pull requests and cut 2 releases."
 ✅ "Since the fix, the screen reader announces every form error, so blind
 customers can finish checkout on their own."
 

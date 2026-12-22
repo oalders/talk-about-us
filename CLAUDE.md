@@ -4,9 +4,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a multi-platform skill that implements Anil Dash's content shareability framework. It audits website copy, SEO descriptions, and marketing content to ensure others can authentically discuss the work without the author present.
+This is a multi-platform plugin of two copy-audit skills:
 
-**Core principle:** "They have to be able to talk about us without us." - Anil Dash
+- `talk-about-us` implements Anil Dash's content shareability framework. It audits website copy, SEO descriptions, and marketing content to ensure others can authentically discuss the work without the author present. Core principle: "They have to be able to talk about us without us." - Anil Dash
+- `made-to-stick` audits blog posts and announcements, especially funding and partnership posts, against the SUCCESs principles from Chip and Dan Heath's *Made to Stick*.
 
 **Supported platforms:** Claude Code, Codex, OpenCode, ChatGPT
 
@@ -25,7 +26,7 @@ claude plugin install talk-about-us@talk-about-us
 
 ## Architecture
 
-This is a documentation-only skill with no build system, dependencies, or executable code.
+This is a documentation-only plugin with no build system, dependencies, or executable code. Design specs and plans live in `docs/superpowers/`.
 
 ```
 skills/
@@ -55,4 +56,4 @@ To check `made-to-stick` after editing it, run the scenarios in `tests/made-to-s
 - `skills/talk-about-us/SKILL.md` - The shareability audit framework with tests, examples, and verification steps
 - `skills/made-to-stick/SKILL.md` - The Made to Stick audit, including the Funder Stories section
 - `.claude-plugin/plugin.json` - Plugin version and metadata
-- `README.md` - User documentation with installation, usage, and a complete real-world audit example
+- `README.md` - User documentation with installation, usage, and one worked audit example per skill
