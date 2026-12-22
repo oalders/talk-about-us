@@ -175,7 +175,7 @@ did x things with the dollars" doesn't.
 
 ### Identify the post type
 
-Name the type at the top of the audit. A post can be more than one type,
+Name the type in the audit's header line (see **Audit Output**). A post can be more than one type,
 such as a renewal announcement that also reports on the first round. Apply
 the checks for every type that fits.
 
@@ -185,7 +185,7 @@ the checks for every type that fits.
 | **Results / renewal** | Reporting what a round achieved | **Outcomes**, not activity. At least one retellable case: who, what would have happened, what happened instead. Tie back to what the announcement promised, if there was one. |
 | **Pilot → scale** | A small pilot is done; asking for more | What the small amount **proved**, as a concrete before and after. Then a believable picture of what the **larger amount buys** that the small one couldn't. |
 
-### The retelling test (rank it first)
+### The retelling test
 
 **Question:** "Could the champion retell this in thirty seconds, two
 retellings away from you, and make the case for the next round?"
@@ -288,7 +288,8 @@ browser."
 Before sending an audit, check:
 1. No sentence in your reply is a rewrite of the author's copy.
 2. Every specific in your reply is from the draft or the author.
-3. There's one clear "fix this first" (or a plain statement that every test
-   passes), and the findings are ranked.
+3. Funder posts open with the one-line header. There's one clear "fix this
+   first" (or a plain statement that every test passes), and the findings
+   are ranked.
 4. Every finding quotes the draft or names what's missing.
 5. The questions ask for what's missing; they don't suggest answers.

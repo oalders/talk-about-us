@@ -300,8 +300,9 @@ Below is the full audit of PrettyGoodPing's front page, demonstrating all four t
 The `made-to-stick` skill checks copy against six principles: Simple,
 Unexpected, Concrete, Credible, Emotional and Stories. For funding posts, it
 also identifies the post type (announcement, results/renewal, or pilot → scale)
-and ranks one check first: **could the champion inside the funder retell this
-in thirty seconds, in a budget meeting, and make the case for the next round?**
+and reports one check up front: **could the champion inside the funder retell
+this in thirty seconds, in a budget meeting, and make the case for the next
+round?** If not, that is the first thing to fix.
 
 It returns findings and questions, not a rewrite. Ask for a draft only if you
 want one.
@@ -322,9 +323,9 @@ An excerpt from a renewal post:
 
 An excerpt from the audit:
 
-> **Post type:** Results/renewal *and* Announcement. Both sets of checks apply.
+> **Header:** Results/renewal *and* Announcement. Retelling test: fail.
 >
-> **Fix this first — Retelling test: fail.** In a budget meeting, the champion
+> **Fix this first (retelling test).** In a budget meeting, the champion
 > at Harbor can say only "they got funded and were busy." Every item in the
 > bullet list is an activity count, not an outcome.
 >
