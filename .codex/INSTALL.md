@@ -10,7 +10,10 @@ Clone the repository alongside your other user skills, then link the skill direc
 mkdir -p ~/.agents/skills
 git clone https://github.com/oalders/talk-about-us.git ~/.agents/skills/talk-about-us-repo
 ln -s ~/.agents/skills/talk-about-us-repo/skills/talk-about-us ~/.agents/skills/talk-about-us
+ln -s ~/.agents/skills/talk-about-us-repo/skills/made-to-stick ~/.agents/skills/made-to-stick
 ```
+
+The second link adds the `made-to-stick` audit. Leave it out if you want only the shareability audit.
 
 If you set `CODEX_HOME` to a custom Codex home and prefer its legacy skill location, replace `~/.agents/skills` above with `"${CODEX_HOME:-$HOME/.codex}/skills"`.
 
@@ -26,6 +29,12 @@ Or reference it directly:
 
 ```
 Use the talk-about-us skill to audit this paragraph: "We're passionate about innovation..."
+```
+
+Or audit a blog post or funding announcement for whether it will stick:
+
+```
+Use the made-to-stick skill to audit this renewal post
 ```
 
 Restart Codex after installing so it discovers the new skill. The skill can then be invoked by asking Codex to use `talk-about-us`.

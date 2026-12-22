@@ -10,9 +10,12 @@ Clone the repository next to your other global OpenCode skills, then link the sk
 mkdir -p ~/.config/opencode/skills
 git clone https://github.com/oalders/talk-about-us.git ~/.config/opencode/skills/talk-about-us-repo
 ln -s ~/.config/opencode/skills/talk-about-us-repo/skills/talk-about-us ~/.config/opencode/skills/talk-about-us
+ln -s ~/.config/opencode/skills/talk-about-us-repo/skills/made-to-stick ~/.config/opencode/skills/made-to-stick
 ```
 
-Alternatively, copy `skills/talk-about-us` into `.opencode/skills/talk-about-us` in a project to make the skill available only in that project.
+The second link adds the `made-to-stick` audit. Leave it out if you want only the shareability audit.
+
+Alternatively, copy `skills/talk-about-us` (and/or `skills/made-to-stick`) into `.opencode/skills/` in a project to make the skill available only in that project.
 
 ## Usage
 
@@ -26,6 +29,12 @@ Or reference it directly:
 
 ```
 @talk-about-us Audit this paragraph: "We're passionate about innovation..."
+```
+
+Or audit a blog post or funding announcement for whether it will stick:
+
+```
+@made-to-stick Audit this renewal post
 ```
 
 Restart OpenCode after installing so it discovers the skill.

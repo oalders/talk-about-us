@@ -8,6 +8,19 @@ A skill that helps you audit content for shareability using [Anil Dash's framewo
 
 **Supported platforms:** Claude Code, Codex, OpenCode, ChatGPT
 
+## Two Audits
+
+This plugin ships two skills. Use either one, or both on copy that matters.
+
+| Skill | Asks | Reach for it when |
+|-------|------|-------------------|
+| `talk-about-us` | Can others explain your work authentically without you there? (Anil Dash's four shareability tests) | Homepages, About pages, SEO titles and descriptions, copy full of jargon or platitudes |
+| `made-to-stick` | Will people remember and retell it? (The six principles from Chip and Dan Heath's *Made to Stick*) | Blog posts and announcements, especially funding, partnership, renewal and pilot posts the funder needs to retell internally |
+
+`made-to-stick` presents ranked findings and asks for the specifics it needs.
+It doesn't rewrite your copy unless you ask it to, and it never invents facts.
+See [Made to Stick Audit](#made-to-stick-audit) below.
+
 ## About
 
 - **Framework:** Created by [Anil Dash](https://www.anildash.com/) - [read the original article](https://www.anildash.com/2025/12/05/talk-about-us-without-us/)
@@ -78,7 +91,7 @@ Or see [docs/README.opencode.md](docs/README.opencode.md) for manual installatio
 
 ### ChatGPT
 
-Paste the contents of [SKILL.md](skills/talk-about-us/SKILL.md) into a ChatGPT conversation to use the framework. New Custom GPT creation is currently unavailable on personal accounts; availability in managed workspaces varies. See [OpenAI's GPT guide](https://help.openai.com/en/articles/8554397-creating-and-editing-gpts) and [detailed ChatGPT instructions](docs/README.chatgpt.md).
+Paste the contents of [talk-about-us SKILL.md](skills/talk-about-us/SKILL.md) or [made-to-stick SKILL.md](skills/made-to-stick/SKILL.md) into a ChatGPT conversation to use that audit. New Custom GPT creation is currently unavailable on personal accounts; availability in managed workspaces varies. See [OpenAI's GPT guide](https://help.openai.com/en/articles/8554397-creating-and-editing-gpts) and [detailed ChatGPT instructions](docs/README.chatgpt.md).
 
 
 ### Local Development
@@ -282,9 +295,64 @@ Below is the full audit of PrettyGoodPing's front page, demonstrating all four t
 >
 > ---
 
+## Made to Stick Audit
+
+The `made-to-stick` skill checks copy against six principles: Simple,
+Unexpected, Concrete, Credible, Emotional and Stories. For funding posts, it
+also identifies the post type (announcement, results/renewal, or pilot → scale)
+and reports one check up front: **could the champion inside the funder retell
+this in thirty seconds, in a budget meeting, and make the case for the next
+round?** If not, that is the first thing to fix.
+
+It returns findings and questions, not a rewrite. Ask for a draft only if you
+want one.
+
+```
+You: Audit this renewal post with made-to-stick
+```
+
+### Example (fictional)
+
+An excerpt from a renewal post:
+
+> We're pleased to share that the Harbor Security Fund has renewed its grant
+> to Quillpack, the package-signing toolkit used by several Linux
+> distributions, for a second year. [...] Over the past twelve months we:
+> closed 40 security-related issues, shipped 3 major releases, published 12
+> blog posts [...]. The second round will let us continue this important work.
+
+An excerpt from the audit:
+
+> **Header:** Results/renewal *and* Announcement. Retelling test: fail.
+>
+> **Fix this first (retelling test).** In a budget meeting, the champion
+> at Harbor can say only "they got funded and were busy." Every item in the
+> bullet list is an activity count, not an outcome.
+>
+> **Ranked findings**
+> 1. *Concrete: fail.* "closed 40 security-related issues" measures effort.
+>    Say what those issues would have allowed if they'd stayed open, and who
+>    was exposed.
+> 2. *Stories: fail.* No person, project or incident appears. Pick one case:
+>    what was at risk, what would have happened, what happened instead.
+> 3. *Announcement check: fail.* "continue this important work" plants no
+>    checkable goal for round two.
+> 4. [...]
+>
+> **Questions for you**
+> - Of the 40 issues, did any matter in particular? What could an attacker
+>   have done if it had stayed open?
+> - Which distributions use Quillpack? Can they be named?
+> - What will be true by the end of round two, and by when?
+
+Once you answer, it re-audits using your facts. It still won't write the
+post unless you ask.
+
 ## Credits
 
 Framework developed by [Anil Dash](https://www.anildash.com/). Read the original article: [They have to be able to talk about us without us](https://www.anildash.com/2025/12/05/talk-about-us-without-us/) (December 5, 2025)
+
+The `made-to-stick` skill is based on the principles in Chip Heath and Dan Heath, *Made to Stick: Why Some Ideas Survive and Others Die* (Random House, 2007). It is an unofficial summary in our own words. The authors are not affiliated with this project.
 
 ## License
 
